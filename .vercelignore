@@ -1,0 +1,11 @@
+/target/
+/src/
+/assets/
+/data/
+Cargo.toml
+Cargo.lock
+Trunk.toml
+index.html
+README.md
+.git
+.DS_Store

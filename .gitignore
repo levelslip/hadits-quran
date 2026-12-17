@@ -1,0 +1,4 @@
+/target/
+/dist/
+/.vercel/
+.DS_Store
