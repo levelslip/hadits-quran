@@ -2,6 +2,7 @@
 /src/
 /assets/
 /data/
+/notebooks/
 Cargo.toml
 Cargo.lock
 Trunk.toml
